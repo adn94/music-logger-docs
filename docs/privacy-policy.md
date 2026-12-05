@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** November 16, 2026
+**Effective Date:** December 5, 2026
 
 ## 1. Responsible Contact (Controller)
 **Ahmet Aydin, DigitalAydin**
@@ -53,6 +53,17 @@ Both apps can open a recognised track in Apple Music. On iPhone, they can also s
 *   **What We Do Not Do:** We do **not** read your Apple Music library or listening history. The lookup and the export go directly from your device to Apple. Our servers are not involved.
 *   **Withdrawal:** You can remove an app's access to Apple Music at any time in the iPhone Settings.
 *   **Policy:** What happens inside Apple Music is subject to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/en-ww/).
+
+### 3.5 Sharing a session with a QR code (Music Hunter)
+When you share a session as an image (Story or List), Music Hunter adds a QR code to the image. Anyone who scans it with Music Hunter installed can add the session to their own account.
+*   **What the code contains:** A link to adn94.github.io with the Apple Music IDs of the tracks in the order they were played, the total number of tracks in the session, the date of the session and a random number. It does **not** contain the session name, times, your favourites, your account or your name.
+*   **Before the code is created:** For tracks without an Apple Music ID, the app looks the track up in Apple's public music catalogue by title and artist, as it does when you open a track in Apple Music.
+*   **You decide where the image goes.** The app creates the image on your device and hands it to the share menu. We do not upload or store the image.
+*   **Opening the code:** The phone's camera or photo app opens the link. The part with the track IDs comes after a "#" and is never sent to a website. If Music Hunter is not installed, the link opens a page on GitHub Pages (GitHub, Inc.) that points to the App Store and Google Play. GitHub receives the request for that page, as for any website, but not the track IDs. [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) applies.
+*   **Adding a received session:** Music Hunter asks first. An account is required. The session is stored like your own sessions, on your device and in your account, marked as "received". Track titles, artists and covers are loaded from Apple's public music catalogue by their Apple Music IDs. A received session never counts as a track you recognised.
+*   **Counting:** Every time you share a session as an image, its code gets a new random number. Unless you close the share menu without sharing, the app sends that number to our server. When someone adds the session, their app sends the same number. For each random number our server stores: the time it was shared, how many times the session was added, how many of the accounts that added it were new (created less than a day before), and the times of the first and the last add. The counting itself stores no account.
+*   **Where a received session is stored:** A received session is stored in the account of the person who added it, like their own sessions, and is marked as received. It has the date and the track order of the original session. Its content could therefore be compared with the original session.
+*   **No camera or photo access:** Music Hunter does not use the camera and does not read your photos. Scanning is done by your phone.
 
 ## 4. Data Retention & Deletion
 *   **Recognition Logs:** Metadata (Title, Artist, Timestamp) is stored locally and, if Sync is enabled, in our secure Supabase cloud.
