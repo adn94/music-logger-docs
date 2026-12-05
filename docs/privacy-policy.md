@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** November 16, 2026
+**Effective Date:** December 5, 2026
 
 ## 1. Responsible Contact (Controller)
 **Ahmet Aydin, DigitalAydin**
